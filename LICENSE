@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Music Visualizer Contributors
+Copyright (c) 2026 Eren Taskin
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -29,9 +29,9 @@ THIRD-PARTY CREDITS
    Licensed under GNU Lesser General Public License v2.1 (LGPL-2.1)
 
    The following components in this project are derived from projectM source code:
-     - app/audio/milkdrop_fft.py  (ported from MilkdropFFT.cpp — Nullsoft BSD license)
-     - app/audio/pcm_buffer.py    (ported from PCM.cpp — LGPL v2.1)
-     - app/presets/manager.py     (.milk preset format parsing)
+     - audio/milkdrop_fft.py   (ported from MilkdropFFT.cpp — Nullsoft BSD license)
+     - audio/pcm_buffer.py    (ported from PCM.cpp — LGPL v2.1)
+     - presets/manager.py     (.milk preset format parsing)
 
    In accordance with LGPL-2.1: modifications to the derived components above
    are made available under the same LGPL-2.1 license. The remainder of this
@@ -41,5 +41,5 @@ THIRD-PARTY CREDITS
 
 2. MilkdropFFT algorithm (embedded in projectM)
    Copyright 2005-2013 Nullsoft, Inc.
-   Licensed under a BSD-style license (see ornekuygulamalar/projectm/src/libprojectM/Audio/MilkdropFFT.cpp)
+   Licensed under a BSD-style license (see https://github.com/projectM-visualizer/projectm/blob/master/src/libprojectM/Audio/MilkdropFFT.cpp)
 

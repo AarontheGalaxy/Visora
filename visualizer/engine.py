@@ -1,19 +1,15 @@
 """
 Visualization engine — software renderer.
 Uses pygame 2D (SDL2 Metal on macOS) with numpy pixel arrays.
-No OpenGL required — works on macOS 16 where OpenGL is removed/broken.
+No OpenGL required, so it keeps working on macOS where OpenGL is deprecated.
 """
 
-import os
-import sys
-import time
 
 try:
     import pygame
 except ImportError:
     raise ImportError("pygame is required. Run: pip install pygame")
 
-import numpy as np
 from audio.analyzer import AudioAnalyzer
 from visualizer.modes.waveform import WaveformMode
 from visualizer.modes.spectrum import SpectrumMode
@@ -67,7 +63,7 @@ class VisualizerEngine:
 
         flags = pygame.FULLSCREEN if fullscreen else 0
         screen = pygame.display.set_mode((w, h), flags)
-        pygame.display.set_caption("Music Visualizer")
+        pygame.display.set_caption("Visora")
 
         # Reusable surface for fast blit (avoids creating new surface every frame)
         surf = pygame.Surface((w, h))

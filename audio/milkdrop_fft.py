@@ -1,7 +1,7 @@
 """
 Direct Python port of projectM's MilkdropFFT.cpp
 Original: Copyright 2005-2013 Nullsoft, Inc. (BSD-style license)
-Source: ornekuygulamalar/projectm/src/libprojectM/Audio/MilkdropFFT.cpp
+Source: https://github.com/projectM-visualizer/projectm/blob/master/src/libprojectM/Audio/MilkdropFFT.cpp
 
 Cooley-Tukey FFT with:
   - Sine-envelope windowing (reduces spectral leakage)

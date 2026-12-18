@@ -2,7 +2,7 @@
 
 A real-time desktop music visualizer that reacts to any sound on your computer.
 It captures system audio, microphone input, a specific application, or an audio
-file, and renders GPU-accelerated animations synchronized to the music.
+file, and renders smooth real-time animations synchronized to the music.
 
 Built on top of the projectM audio analysis engine with a clean, accessible user
 interface designed so that anyone — including first-time users — can get it

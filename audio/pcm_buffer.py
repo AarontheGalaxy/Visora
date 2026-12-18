@@ -1,7 +1,8 @@
 """
 Direct Python port of projectM's PCM.cpp ring-buffer + spectrum pipeline.
 Original: Copyright (C) 2003-2024 projectM Team (LGPL v2.1)
-Source: ornekuygulamalar/projectm/src/libprojectM/Audio/PCM.cpp
+Source: https://github.com/projectM-visualizer/projectm/blob/master/src/libprojectM/Audio/PCM.cpp
+SPDX-License-Identifier: LGPL-2.1-only (this file stays under the projectM license, see LICENSE)
 
 Double-buffered ring buffer with mutex — safe between audio thread (writer)
 and render thread (reader). Mirrors projectM's UpdateFrameAudioData flow.

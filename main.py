@@ -4,10 +4,8 @@ Visora — Entry point.
 Flow:
   1. Acquire single-instance lock (prevent duplicate windows)
   2. Show Dear PyGui selection screen (choose source, mode, preset)
-     DearPyGui uses GLFW internally; on exit it calls glfwTerminate().
   3. Start audio source thread
-  4. Re-initialise GLFW and run the OpenGL visualizer on the main thread
-     (safe because DearPyGui fully terminated GLFW before we get here)
+  4. Run the pygame software renderer on the main thread
 """
 
 import sys
@@ -39,7 +37,7 @@ def _run():
     favorites = FavoritesManager()
 
     screen = SelectionScreen(preset_manager, favorites)
-    config = screen.run()          # DearPyGui runs here; GLFW terminated on exit
+    config = screen.run()          # DearPyGui runs here and shuts down on exit
 
     if config is None:
         sys.exit(0)
@@ -52,7 +50,7 @@ def _run():
     engine.set_frame_hook(analyzer.update)
 
     try:
-        engine.run()               # re-initialises GLFW, opens visualizer window
+        engine.run()               # opens the visualizer window
     finally:
         source.stop()
 
